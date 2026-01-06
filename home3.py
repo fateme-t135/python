@@ -50,7 +50,7 @@ def draw_room():
 
 def draw_left_wall_door():
     # رنگ در قهوه‌ای تیره
-    glColor3f(0.5, 0.25, 0.1)
+    glColor3f(0.5, 0.29, 0.1)
     glBegin(GL_QUADS)
     # مختصات در روی دیوار سمت چپ (مثلا پایین دیوار)
     glVertex2f(-30, -18)

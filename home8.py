@@ -197,7 +197,7 @@ def main():
         rectangle7()
         glColor3f(0,0.3,0.8)
         rectangle9()
-        glColor3f(0,0,0)
+        glColor3f(0,0.5,0)
         draw_lines()
          
         pygame.display.flip()  # هب شیامن یناسرزور 
