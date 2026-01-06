@@ -60,7 +60,7 @@ def draw_left_wall_door():
     glEnd()
 
     # قاب در (اختیاری)
-    glColor3f(0.3, 0.15, 0.05)
+    glColor3f(0.3, 0.1, 0.05)
     glLineWidth(3)
     glBegin(GL_LINE_LOOP)
     glVertex2f(-30, -18)
