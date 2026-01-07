@@ -185,7 +185,7 @@ def main():
         rectangle1()
         glColor3f(0, 1 , 0)
         rectangle2() 
-        glColor3f(0.7, 0.30, 0)
+        glColor3f(0.7, 0.39, 0)
         triangle()
         glColor3f(0.5, 0, 0)
         triangle2()
